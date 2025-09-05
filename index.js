@@ -7,3 +7,6 @@ function sayName() {
 function isAbove18() {
   return age > 18;
 }
+function newFn() {
+  console.log("I am a new function");
+}
