@@ -1,1 +1,3 @@
-function sayHello() {}
+function sayHello() {
+  console.log("New Features added");
+}
